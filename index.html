@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth bg-[#FFF9F5] text-[#403A38]">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan — Romeo & Juliet</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            soft: {
+              bg: '#FFF9F5',
+              surface: '#F8EDEA',
+              primary: '#A96F7B',
+              secondary: '#8F7C78',
+              accent: '#C9A98A',
+              text: '#403A38',
+            }
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Lightweight CSS Transitions */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-soft-bg text-soft-text font-sans antialiased selection:bg-soft-primary/20 selection:text-soft-primary min-h-screen overflow-x-hidden">
+
+  <!-- ==================== 1. OPENING / COVER ==================== -->
+  <section id="cover" class="fixed inset-0 z-50 flex flex-col justify-between p-6 bg-soft-bg transition-all duration-700 ease-in-out">
+    <!-- Soft Background Overlay with Floral Detail -->
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1000')] bg-cover bg-center opacity-10"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-soft-bg/80 via-transparent to-soft-bg"></div>
+
+    <div class="relative z-10 text-center pt-8">
+      <span class="text-[11px] tracking-[0.3em] uppercase text-soft-secondary font-medium">The Wedding Of</span>
+    </div>
+
+    <div class="relative z-10 text-center space-y-3 my-auto">
+      <div class="w-10 h-10 mx-auto text-soft-primary opacity-80 mb-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+      <h1 class="font-serif text-4xl sm:text-5xl font-semibold text-soft-primary tracking-wide">Romeo &amp; Juliet</h1>
+      <p class="text-xs tracking-[0.25em] uppercase text-soft-secondary font-light">25 . 10 . 2026</p>
+    </div>
+
+    <div class="relative z-10 w-full max-w-xs mx-auto pb-6">
+      <button onclick="openInvitation()" class="w-full py-3.5 bg-soft-primary text-white text-xs font-semibold tracking-[0.15em] uppercase rounded-full shadow-md transition hover:bg-opacity-90 active:scale-98">
+        Buka Undangan
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
+  <main id="main-content" class="max-w-md mx-auto min-h-screen px-5 py-10 space-y-16 overflow-hidden">
+
+    <!-- ==================== 2. HERO / COUPLE ==================== -->
+    <section class="fade-up text-center space-y-6 pt-4">
+      <div class="relative w-60 h-72 mx-auto rounded-t-full overflow-hidden border-4 border-soft-surface shadow-sm">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=600" alt="Foto Pasangan Romeo & Juliet" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="space-y-2">
+        <h2 class="font-serif text-3xl font-semibold text-soft-primary">Romeo &amp; Juliet</h2>
+        <p class="font-serif italic text-sm text-soft-secondary max-w-xs mx-auto leading-relaxed">
+          "Two hearts, one journey, and a lifetime to share."
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 3. COUPLE INTRODUCTION ==================== -->
+    <section class="fade-up space-y-6 bg-soft-surface/60 p-6 rounded-2xl text-center border border-soft-primary/10">
+      <div class="space-y-1">
+        <span class="text-[10px] tracking-[0.25em] uppercase text-soft-secondary font-semibold">Mempelai</span>
+        <h3 class="font-serif text-2xl font-semibold text-soft-primary">Kami Yang Berbahagia</h3>
+      </div>
+
+      <!-- Groom -->
+      <div class="space-y-1">
+        <h4 class="font-serif text-2xl text-soft-primary font-semibold">Romeo Ahmad</h4>
+        <p class="text-xs text-soft-secondary leading-relaxed font-light">
+          Putra dari Bapak Ahmad &amp; Ibu Fatimah
+        </p>
+      </div>
+
+      <div class="font-serif italic text-2xl text-soft-accent">&amp;</div>
+
+      <!-- Bride -->
+      <div class="space-y-1">
+        <h4 class="font-serif text-2xl text-soft-primary font-semibold">Juliet Lestari</h4>
+        <p class="text-xs text-soft-secondary leading-relaxed font-light">
+          Putri dari Bapak Budi &amp; Ibu Sarah
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 4. WEDDING EVENTS ==================== -->
+    <section class="fade-up space-y-4">
+      <div class="text-center space-y-1">
+        <span class="text-[10px] tracking-[0.25em] uppercase text-soft-secondary font-semibold">Rangkaian Acara</span>
+        <h3 class="font-serif text-2xl font-semibold text-soft-primary">Waktu &amp; Tempat</h3>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Akad Card -->
+        <div class="bg-white border border-soft-primary/15 p-6 rounded-2xl text-center space-y-2 shadow-sm">
+          <span class="inline-block px-3 py-1 bg-soft-surface text-soft-primary text-[10px] font-semibold tracking-wider rounded-full uppercase">Akad Nikah</span>
+          <h4 class="font-serif text-xl font-semibold text-soft-text">Minggu, 25 Oktober 2026</h4>
+          <p class="text-xs text-soft-secondary">Pukul 08.00 WIB — Selesai</p>
+        </div>
+
+        <!-- Resepsi Card -->
+        <div class="bg-white border border-soft-primary/15 p-6 rounded-2xl text-center space-y-2 shadow-sm">
+          <span class="inline-block px-3 py-1 bg-soft-surface text-soft-primary text-[10px] font-semibold tracking-wider rounded-full uppercase">Resepsi</span>
+          <h4 class="font-serif text-xl font-semibold text-soft-text">Minggu, 25 Oktober 2026</h4>
+          <p class="text-xs text-soft-secondary">Pukul 11.00 WIB — Selesai</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. COUNTDOWN ==================== -->
+    <section class="fade-up bg-soft-surface p-6 rounded-2xl border border-soft-primary/10 text-center space-y-4">
+      <span class="text-[10px] tracking-[0.2em] uppercase text-soft-secondary font-semibold">Menghitung Hari</span>
+      
+      <div class="grid grid-cols-4 gap-2 text-center">
+        <div class="bg-white/80 p-3 rounded-xl border border-soft-primary/10">
+          <span id="cd-days" class="font-serif text-2xl text-soft-primary font-semibold block">00</span>
+          <span class="text-[9px] text-soft-secondary uppercase tracking-wider mt-0.5 block">Hari</span>
+        </div>
+        <div class="bg-white/80 p-3 rounded-xl border border-soft-primary/10">
+          <span id="cd-hours" class="font-serif text-2xl text-soft-primary font-semibold block">00</span>
+          <span class="text-[9px] text-soft-secondary uppercase tracking-wider mt-0.5 block">Jam</span>
+        </div>
+        <div class="bg-white/80 p-3 rounded-xl border border-soft-primary/10">
+          <span id="cd-minutes" class="font-serif text-2xl text-soft-primary font-semibold block">00</span>
+          <span class="text-[9px] text-soft-secondary uppercase tracking-wider mt-0.5 block">Menit</span>
+        </div>
+        <div class="bg-white/80 p-3 rounded-xl border border-soft-primary/10">
+          <span id="cd-seconds" class="font-serif text-2xl text-soft-primary font-semibold block">00</span>
+          <span class="text-[9px] text-soft-secondary uppercase tracking-wider mt-0.5 block">Detik</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. SIMPLE GALLERY ==================== -->
+    <section class="fade-up space-y-4">
+      <div class="text-center space-y-1">
+        <span class="text-[10px] tracking-[0.25em] uppercase text-soft-secondary font-semibold">Galeri Foto</span>
+        <h3 class="font-serif text-2xl font-semibold text-soft-primary">Momen Bahagia</h3>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <div class="h-44 rounded-xl overflow-hidden border border-soft-primary/10 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=500" alt="Galeri 1" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+        </div>
+        <div class="h-44 rounded-xl overflow-hidden border border-soft-primary/10 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=500" alt="Galeri 2" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+        </div>
+        <div class="h-44 rounded-xl overflow-hidden border border-soft-primary/10 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=500" alt="Galeri 3" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+        </div>
+        <div class="h-44 rounded-xl overflow-hidden border border-soft-primary/10 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=500" alt="Galeri 4" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. LOCATION ==================== -->
+    <section class="fade-up text-center space-y-4 bg-white p-6 rounded-2xl border border-soft-primary/15 shadow-sm">
+      <div class="space-y-2">
+        <span class="text-[10px] tracking-[0.25em] uppercase text-soft-secondary font-semibold">Lokasi Acara</span>
+        <h3 class="font-serif text-2xl font-semibold text-soft-primary">The Glass House Ballroom</h3>
+        <p class="text-xs text-soft-secondary leading-relaxed max-w-xs mx-auto">
+          Jl. Siliwangi No. 123, Bogor, Jawa Barat
+        </p>
+      </div>
+
+      <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-block w-full py-3 bg-soft-primary text-white text-xs font-semibold tracking-wider uppercase rounded-full shadow transition hover:bg-opacity-90 active:scale-98">
+        Lihat Lokasi (Google Maps)
+      </a>
+    </section>
+
+    <!-- ==================== 8. RSVP ==================== -->
+    <section class="fade-up space-y-4">
+      <div class="bg-soft-surface p-6 rounded-2xl border border-soft-primary/15 space-y-4">
+        <div class="text-center space-y-1">
+          <span class="text-[10px] tracking-[0.25em] uppercase text-soft-secondary font-semibold">Konfirmasi</span>
+          <h3 class="font-serif text-2xl font-semibold text-soft-primary">Kehadiran Tamu</h3>
+        </div>
+
+        <form id="rsvp-form" onsubmit="handleRSVP(event)" class="space-y-4 text-left">
+          <div>
+            <label for="rsvp-name" class="block text-[11px] font-medium uppercase tracking-wider text-soft-secondary mb-1">Nama Lengkap</label>
+            <input type="text" id="rsvp-name" required placeholder="Tuliskan nama Anda" class="w-full bg-white border border-soft-primary/20 rounded-xl p-3 text-xs text-soft-text focus:outline-none focus:border-soft-primary" />
+          </div>
+
+          <div>
+            <label for="rsvp-status" class="block text-[11px] font-medium uppercase tracking-wider text-soft-secondary mb-1">Konfirmasi Kehadiran</label>
+            <select id="rsvp-status" required class="w-full bg-white border border-soft-primary/20 rounded-xl p-3 text-xs text-soft-text focus:outline-none focus:border-soft-primary">
+              <option value="Berkenan Hadir">Berkenan Hadir</option>
+              <option value="Tidak Dapat Hadir">Tidak Dapat Hadir</option>
+            </select>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 bg-soft-primary text-white text-xs font-semibold tracking-wider uppercase rounded-full shadow transition hover:bg-opacity-90 active:scale-98">
+            Kirim Konfirmasi
+          </button>
+        </form>
+
+        <!-- Feedback Alert Container -->
+        <div id="rsvp-feedback" class="hidden p-3 bg-white/80 border border-soft-primary/20 rounded-xl text-center text-xs text-soft-primary font-medium"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CLOSING ==================== -->
+    <section class="fade-up text-center space-y-5 pt-4">
+      <div class="w-8 h-8 mx-auto text-soft-primary/60">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+
+      <p class="text-xs text-soft-secondary leading-relaxed font-light max-w-xs mx-auto">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
+      </p>
+
+      <div class="space-y-1">
+        <h3 class="font-serif text-2xl font-semibold text-soft-primary">Romeo &amp; Juliet</h3>
+        <p class="text-[10px] tracking-[0.2em] text-soft-secondary uppercase">25 . 10 . 2026</p>
+      </div>
+
+      <div class="pt-8 border-t border-soft-primary/10">
+        <span class="text-[9px] tracking-[0.2em] text-soft-secondary/60 uppercase">BASIC TEMPLATE #2 — SOFT ROMANTIC</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script>
+    // 1. Cover Unlock Script
+    function openInvitation() {
+      const cover = document.getElementById('cover');
+      cover.classList.add('opacity-0', 'pointer-events-none');
+      setTimeout(() => cover.remove(), 700);
+    }
+
+    // 2. Intersection Observer (Lightweight Scroll Animation)
+    const observerOptions = {
+      root: null,
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // 3. Countdown Timer (Target: Oct 25, 2026, 08:00 WIB)
+    const targetDate = new Date('October 25, 2026 08:00:00').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = targetDate - now;
+
+      if (diff > 0) {
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        document.getElementById('cd-days').innerText = String(days).padStart(2, '0');
+        document.getElementById('cd-hours').innerText = String(hours).padStart(2, '0');
+        document.getElementById('cd-minutes').innerText = String(minutes).padStart(2, '0');
+        document.getElementById('cd-seconds').innerText = String(seconds).padStart(2, '0');
+      }
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // 4. Safe RSVP Demo Handler
+    function handleRSVP(e) {
+      e.preventDefault();
+      
+      const nameVal = document.getElementById('rsvp-name').value.trim();
+      const statusVal = document.getElementById('rsvp-status').value;
+      const feedback = document.getElementById('rsvp-feedback');
+
+      if (!nameVal) return;
+
+      // Safe Output Generation (textContext prevents XSS)
+      feedback.textContent = `Terima kasih ${nameVal}, konfirmasi (${statusVal}) Anda telah berhasil dikirim.`;
+      feedback.classList.remove('hidden');
+
+      document.getElementById('rsvp-form').reset();
+    }
+  </script>
+</body>
+</html>
